@@ -1,0 +1,242 @@
+fileFormatVersion: 2
+guid: 7729fa57aa1882441bb3e10398eddabe
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_BKeys_BaseColor
+    second: {fileID: 2800000, guid: 107904531db267941b8a305287cf19bf, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_BKeys_Metallic
+    second: {fileID: 2800000, guid: 4cc1b8a13eef21e4590ab54b06d03786, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_BKeys_Roughness
+    second: {fileID: 2800000, guid: 26df9fa9ed6fcfb46b748c1f308c32a5, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_Body_BaseColor
+    second: {fileID: 2800000, guid: 276bb06ed3a1c01429747fb3a85ad96a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_Body_Metallic
+    second: {fileID: 2800000, guid: 945ba8f6233378a4fb1cad47a0a2c179, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_Body_Roughness
+    second: {fileID: 2800000, guid: d8c55d16e80fb9e4fb6d556a04af61d7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_Buttons_BaseColor
+    second: {fileID: 2800000, guid: 134ec44096600d14cbf3f5fd27edf4ee, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_Buttons_Metallic
+    second: {fileID: 2800000, guid: 95c1442433338ce4b8fe7e07340d6fe8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_Buttons_Roughness
+    second: {fileID: 2800000, guid: 069063aa4511c724d839c7ec39bd4210, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_Cylinder_BaseColor
+    second: {fileID: 2800000, guid: dd5923900eabc974aa9cc27ff7d283f4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_Cylinder_Metallic
+    second: {fileID: 2800000, guid: e42925ca776394641b297b1e320525bb, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_Cylinder_Roughness
+    second: {fileID: 2800000, guid: a2873a8dc75864b47afc90d0349ee136, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_Speaker_BaseColor
+    second: {fileID: 2800000, guid: 772376205a99ea24c9292cba46b721f7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_Speaker_Metallic
+    second: {fileID: 2800000, guid: 03cb54ac86c3ef24e946ce94fd20085f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_Speaker_Roughness
+    second: {fileID: 2800000, guid: 95530a01e0ae9224192cee53add0e5b7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_StandPart_BaseColor
+    second: {fileID: 2800000, guid: 6897c0558b912f9499ad1ea573e33e35, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_StandPart_Metallic
+    second: {fileID: 2800000, guid: d41e0877ada56ef429e6fb79e981487e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_StandPart_Roughness
+    second: {fileID: 2800000, guid: c35448a4a4fdc5349a2967a2f79ab8e2, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_Stand_BaseColor
+    second: {fileID: 2800000, guid: dd9c24f410955e64380b45b44eda8dac, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_Stand_Metallic
+    second: {fileID: 2800000, guid: 672dc0c53c89a734faa559d622e4a69b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_Stand_Roughness
+    second: {fileID: 2800000, guid: 1d32cc5d48db1d649b6fbc8e3030db5f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_TopPart_BaseColor
+    second: {fileID: 2800000, guid: dc87b829470207a4ca388cbc0aeee8ec, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_TopPart_Metallic
+    second: {fileID: 2800000, guid: 34e58318c51d8094e862709530886dc1, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_TopPart_Roughness
+    second: {fileID: 2800000, guid: 25f00765c71b912499c2bdcae8b57983, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_WKeys_BaseColor
+    second: {fileID: 2800000, guid: a58a6c3357e1dc2499024b1c5d514791, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_WKeys_Metallic
+    second: {fileID: 2800000, guid: 7d3e0c2c55c519946acc6c7e429e1474, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Piano_WKeys_Roughness
+    second: {fileID: 2800000, guid: 2c5eec2652c312b4d8e67ca584206ef6, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

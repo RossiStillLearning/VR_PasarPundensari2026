@@ -1,0 +1,434 @@
+fileFormatVersion: 2
+guid: c02b61409e09fc54eb0c54d1da07d94d
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_1
+    second: {fileID: 2100000, guid: 425e146240c340a4f818e90e792a7cac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_10
+    second: {fileID: 2100000, guid: 67a3dfb71f9fd6049bdf3558daa614e1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_11
+    second: {fileID: 2100000, guid: aa7a81f9bc9fb944691a5daadc922662, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_12
+    second: {fileID: 2100000, guid: 962a3068849af1940a768553cdf4f564, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_13
+    second: {fileID: 2100000, guid: a9e031920aa5c41499ad454035cf9d7a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_14
+    second: {fileID: 2100000, guid: b9827118519e7c041b417016a3a8e3d5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_15
+    second: {fileID: 2100000, guid: 780e5b3a6dd2ece48ab1bb4f68c695a8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_16
+    second: {fileID: 2100000, guid: 9457b167f3cc11545bc612753e983282, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_17
+    second: {fileID: 2100000, guid: 6e28407318c1df7449cadbd1ed05a40b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_18
+    second: {fileID: 2100000, guid: 1f66f6d91e3675743abbf199e9fe651f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_19
+    second: {fileID: 2100000, guid: ecc1ae22fbda2814991c5a20c7275b3d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_2
+    second: {fileID: 2100000, guid: 84e6d55ea8d78fa4889362e3c3e9de2c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_20
+    second: {fileID: 2100000, guid: eb89e5b45a146204fbf9ccd74333c73e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_21
+    second: {fileID: 2100000, guid: f006c711998cedc46847c8796128064b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_22
+    second: {fileID: 2100000, guid: 5d6ed671d649a3041a5d74f87df5806c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_23
+    second: {fileID: 2100000, guid: 7839d1b22fd3c1848ab32e4bd85cd521, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_24
+    second: {fileID: 2100000, guid: ea753e7a705c6944a9531c695983b0f8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_25
+    second: {fileID: 2100000, guid: cd5fe2b08f7730044a1990fac4bd4c92, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_26
+    second: {fileID: 2100000, guid: 097c543fa2f4ada4faea0f146eeddabe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_27
+    second: {fileID: 2100000, guid: cb1a815736062e7478b492e9e1df6ee0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_28
+    second: {fileID: 2100000, guid: f202e0bc3b866ed4bba054f8089e86fa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_29
+    second: {fileID: 2100000, guid: 7ee4ed177d18c914a82bf89ce05680b0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_3
+    second: {fileID: 2100000, guid: e7b2b36bd7fb867448fd62c6aaa0266d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_30
+    second: {fileID: 2100000, guid: a683f9ff05a3f134899e640244adf6b8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_31
+    second: {fileID: 2100000, guid: 40584e586ca761346a2ab7f9bb41a5e3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_32
+    second: {fileID: 2100000, guid: 389a3c547d459854ab98d4479828536b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_33
+    second: {fileID: 2100000, guid: e8bfd3374cb855f46a8ace9af0489551, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_34
+    second: {fileID: 2100000, guid: 3d609b16e478db848ae2ea6a3033e504, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_35
+    second: {fileID: 2100000, guid: 22eea81ac63527c4f91d229623bc082b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_36
+    second: {fileID: 2100000, guid: 63e95343e4818d84b9da0ed329cb0da8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_37
+    second: {fileID: 2100000, guid: 5a7db98901ffd9f4aa446adfecedf05b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_38
+    second: {fileID: 2100000, guid: 4bc8044fb52460d489be64f0295107a5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_39
+    second: {fileID: 2100000, guid: d8facfc116ff15a47b1af908772d6625, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_4
+    second: {fileID: 2100000, guid: fb713f30eabee934d9ed041826cec7e6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_40
+    second: {fileID: 2100000, guid: 794f1b07e3a86e6478ed7ab932b05793, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_41
+    second: {fileID: 2100000, guid: 923577c7860f50f4b8d8143656ae64fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_42
+    second: {fileID: 2100000, guid: 5d6ff96f4e6eea149b747e5dd21cd008, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_43
+    second: {fileID: 2100000, guid: 11f4182b8be55a249994f5445b654d80, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_44
+    second: {fileID: 2100000, guid: 10777828a69b9c242a900e1a74564256, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_45
+    second: {fileID: 2100000, guid: e348e51dcd300274dbd447fc38c87473, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_46
+    second: {fileID: 2100000, guid: 6a43755730d32574491cbc81a4f874f0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_47
+    second: {fileID: 2100000, guid: 9f5d1e8e29e66ff4fa49076599bc0a6c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_48
+    second: {fileID: 2100000, guid: b12ffff1ce6628d45869d0ccc543eb26, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_49
+    second: {fileID: 2100000, guid: 39a39fc9c7f705c49be44ad87c3b021d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_5
+    second: {fileID: 2100000, guid: 063508eda852f154a9f9fbd6655fdc5b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_50
+    second: {fileID: 2100000, guid: 85c8109b4d31e07439a101f7b329b5bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_51
+    second: {fileID: 2100000, guid: 9db94ba5399b3bf44b5fc56eb2e6db9f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_52
+    second: {fileID: 2100000, guid: 5b8b3d191bd79ca4990c10db3481a1f8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_53
+    second: {fileID: 2100000, guid: 379844ad836313241b14eb3451d45752, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_54
+    second: {fileID: 2100000, guid: 3820830d826665b4aaf037004702a02d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_55
+    second: {fileID: 2100000, guid: 8a1a3edee8ae38f4680e22bddca46f62, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_56
+    second: {fileID: 2100000, guid: 6e3174fb478d4f94d98ba99737818133, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_57
+    second: {fileID: 2100000, guid: 25e37f589c9cddd4b8bd071978d85549, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_58
+    second: {fileID: 2100000, guid: ca1d092954502b641b1def9c9d262a2b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_59
+    second: {fileID: 2100000, guid: 6036a65ca50fc0642a4d28bd07d705e3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_6
+    second: {fileID: 2100000, guid: d3d5b7d30851457439fa3d7904422e6f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_60
+    second: {fileID: 2100000, guid: 4bae91d57457c594b8c8205cf3b0c3a0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_61
+    second: {fileID: 2100000, guid: 86a2c6c6d628bd0439fae344300ca2bc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_62
+    second: {fileID: 2100000, guid: f9dadb5fb973f4144ae0c6d42694ee83, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_63
+    second: {fileID: 2100000, guid: b6a8f092fc67ed246ae8bba64ed4aa8b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_64
+    second: {fileID: 2100000, guid: e0ca878ac3d6546419899eb9cdede0d4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_65
+    second: {fileID: 2100000, guid: cea8556860a69924dabe322b1d7c775a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_7
+    second: {fileID: 2100000, guid: 6ff988eb6e420ac4f896f4af3e600940, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_8
+    second: {fileID: 2100000, guid: 7dfb2e967c886a742b02acfd9d56f8c5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: succulent_euphorbia_mtl_9
+    second: {fileID: 2100000, guid: a44ef339c50576049926b31517993227, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
